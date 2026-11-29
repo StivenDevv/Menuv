@@ -1,9 +1,19 @@
 # Database
 
-`ST_multicharacter` uses `oxmysql` and integrates directly with your framework's core character tables.
+```sql
+CREATE TABLE IF NOT EXISTS `multicharacter_slots` (
+    `identifier` VARCHAR(60) NOT NULL,
+    `slots` INT(11) NOT NULL,
+    PRIMARY KEY (`identifier`) USING BTREE,
+    INDEX `slots` (`slots`) USING BTREE
+) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4;
 
-### Database Notes
-
-* **Qbox / QBCore**: Reads and manages records in the `players` table using `citizenid` and `license`.
-* **ESX**: Reads and manages records in the `users` table using character slot identifiers.
-* **VIP Slots**: Any custom slot limit overrides are persisted automatically if enabled in `config.lua`.
+ALTER TABLE `users`
+    ADD COLUMN IF NOT EXISTS `firstname` VARCHAR(50) NULL DEFAULT NULL,
+    ADD COLUMN IF NOT EXISTS `lastname` VARCHAR(50) NULL DEFAULT NULL,
+    ADD COLUMN IF NOT EXISTS `dateofbirth` VARCHAR(25) NULL DEFAULT NULL,
+    ADD COLUMN IF NOT EXISTS `sex` VARCHAR(10) NULL DEFAULT 'm',
+    ADD COLUMN IF NOT EXISTS `height` INT(11) NULL DEFAULT 175,
+    ADD COLUMN IF NOT EXISTS `nationality` VARCHAR(50) NULL DEFAULT 'Española',
+    ADD COLUMN IF NOT EXISTS `disabled` TINYINT(1) NULL DEFAULT '0';
+```

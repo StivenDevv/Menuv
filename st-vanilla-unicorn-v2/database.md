@@ -1,8 +1,22 @@
 # Database
 
-`ST_unicornV2` integrates with your framework's job/society system and `ox_inventory` bar stashes.
+```sql
+INSERT INTO `addon_account` (name, label, shared) VALUES
+	('society_unicorn', 'Unicorn', 1);
 
-### Database Notes
+INSERT INTO `addon_inventory` (name, label, shared) VALUES
+	('society_unicorn', 'Unicorn', 1);
 
-* Ensure the `unicorn` job and grades are configured in your framework jobs table / shared config (or run the included SQL snippet if provided).
-* Bar stashes and society accounting persist automatically through `ox_inventory` and `oxmysql`.
+INSERT INTO `datastore` (name, label, shared) VALUES
+	('society_unicorn', 'Unicorn', 1);
+
+INSERT INTO `jobs` (name, label) VALUES
+	('unicorn', 'Unicorn');
+
+INSERT INTO `job_grades` (job_name, grade, name, label, salary, skin_male, skin_female) VALUES
+	('unicorn', 0, 'recrue', 'Recruit', 120, '{}', '{}'),
+	('unicorn', 1, 'novice', 'Novice', 240, '{}', '{}'),
+	('unicorn', 2, 'experimente', 'Experienced', 360, '{}', '{}'),
+	('unicorn', 3, 'chief', 'Team Leader', 480, '{}', '{}'),
+	('unicorn', 4, 'boss', 'Boss', 600, '{}', '{}');
+```

@@ -1,8 +1,13 @@
 # Database
 
-`ST_startpackV2` uses `oxmysql` to prevent duplicate starter pack claims per character/identifier.
-
-### Database Notes
-
-* Database table/column tracking is handled automatically via `oxmysql` (or import the included `.sql` file if provided in the resource folder).
-* Ensure `oxmysql` starts **before** `ST_startpackV2` in `server.cfg`.
+```sql
+CREATE TABLE IF NOT EXISTS `ST_startpackV2` (
+  `id` INT(11) NOT NULL AUTO_INCREMENT,
+  `identifier` VARCHAR(255) NOT NULL,
+  `date` TIMESTAMP NOT NULL DEFAULT CURRENT_TIMESTAMP,
+  `vehicle_id` INT(11) NULL DEFAULT NULL,
+  `vehicle_delivered` TINYINT(1) NOT NULL DEFAULT 0,
+  PRIMARY KEY (`id`),
+  UNIQUE KEY `identifier` (`identifier`)
+) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4;
+```

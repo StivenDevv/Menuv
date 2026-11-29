@@ -1,7 +1,24 @@
 # Config
 
-## ⚙️ Configuration (`config.lua`)
+```lua
+Configuration = {
+    Framework = 'auto',
+    Mysql = 'oxmysql',
+    Language = 'en',
 
-* **Included Starter Jobs**: Enable/disable and configure routes for delivery, maintenance, logistics, garbage, and farming jobs.
-* **Level Progression**: Adjust XP requirements per level and payout multipliers.
-* **Vehicle Rentals**: Configure job vehicle models, spawn points, and rental deposit fees.
+    UseTarget = true,
+    UseClothes = true,
+    toolbelt = true,
+    EquipToolAutomatically = false,
+    ZoomandCameras = true,
+
+    ControlKey_TakeObj = 73,
+    Maxlevel = 10,
+    Color_UI = "#f59e0b",
+    Color_Marker = { 245, 158, 11 },
+
+    SkillCheck = {
+        enable = false
+    }
+}
+```

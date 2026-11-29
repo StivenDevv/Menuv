@@ -1,12 +1,27 @@
 # Config
 
-Configure bakery coordinates, baking timers, delivery routes, and pricing in `config.lua`.
+```lua
+Config = {}
 
-### Main Configuration Options
+Config.Locale = 'en'
+Config.Framework = 'auto'
+Config.Inventory = 'auto'
+Config.Target = 'auto'
 
-| Option            | Description                                                   |
-| ----------------- | ------------------------------------------------------------- |
-| `Config.JobName`  | Job identifier required for employees (e.g. `cookies`)        |
-| `Config.Stations` | Dough prep, oven, packaging counter, and register coordinates |
-| `Config.Delivery` | Delivery vehicle spawn, route rewards, and cooldowns          |
-| `Config.Recipes`  | Cookie flavors, required ingredients, and crafting duration   |
+Config.JobName = 'whitewindows'
+Config.BossMinGrade = 3
+Config.SocietyName = 'society_whitewindows'
+Config.SocietyBank = 'whitewindows'
+
+Config.image_location = 'nui://ox_inventory/web/images/'
+
+Config.AddArmor = true
+Config.Armor = 50
+Config.HighEffect = true
+
+Config.ExhaleParticle = {
+    dict = "core",
+    name = "exp_grd_bzgas_smoke",
+    bone = 47495,
+}
+```

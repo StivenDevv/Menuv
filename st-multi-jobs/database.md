@@ -1,14 +1,9 @@
 # Database
 
-## 🗄️ Database Setup (SQL)
-
-`ST_Multijobs` uses **`oxmysql`** to persistently store each player's unlocked jobs, job grades, and permissions without losing progress when switching jobs.
-
-***
-
-## 📋 Database Requirements
-
-| Requirement | Details                                                            |
-| ----------- | ------------------------------------------------------------------ |
-| `oxmysql`   | Required and must start **before** `ST_Multijobs` in `server.cfg`. |
-| Engine      | MySQL 8.0+ / MariaDB 10.5+ recommended.                            |
+```sql
+CREATE TABLE IF NOT EXISTS `multijobs` (
+  `identifier` varchar(60) NOT NULL,
+  `jobs` longtext NOT NULL,
+  PRIMARY KEY (`identifier`)
+) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicode_ci;
+```

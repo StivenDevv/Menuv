@@ -1,18 +1,31 @@
 # Config
 
-## ⚙️ Configuration & Catalog
+```lua
+Config = {}
 
-* **Online Catalog**: Includes **+234 props** from Plebmasters Forge ready to preview and spawn in-game.
-* **Permissions**: Configure admin groups/ACE permissions and placement options inside `config.lua`.
+Config.Locale = 'en'
+Config.Framework = 'auto'
+Config.Debug = false
 
-***
+Config.Command = 'propplacer'
+Config.Commands = {
+    OpenMenu = 'propplacer'
+}
 
-## 🎮 Placement HUD Controls
+Config.AdminGroup = 'admin'
+Config.QBCore = {
+    UseAcePermissions = true,
+    AcePermission = 'command',
+    FallbackPermission = 'admin'
+}
 
-| Key / Input                  | Action                       |
-| ---------------------------- | ---------------------------- |
-| **Arrow Keys**               | Move prop horizontally       |
-| **`Q` / `E` or Mouse Wheel** | Rotate prop on Z-axis        |
-| **`PgUp` / `PgDn`**          | Raise / lower prop on Z-axis |
-| **`ENTER`**                  | Save prop placement          |
-| **`BACKSPACE` / `X`**        | Cancel placement             |
+Config.UI = {
+    UseOxLib = true,
+}
+
+Config.Placement = {
+    MoveSpeed = 0.04,
+    HeightSpeed = 0.02,
+    RotateSpeed = 4.0
+}
+```

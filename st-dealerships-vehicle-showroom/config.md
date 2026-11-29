@@ -1,7 +1,16 @@
 # Config
 
-## ⚙️ Configuration (`config.lua`)
+```lua
+Config = Config or {}
 
-* **Vehicle Catalog & Categories**: Define vehicle models, display prices, dealership categories, and stock settings.
-* **3D Test Drives & Color Picker**: Configure test drive timers, spawn coordinates, and live vehicle color customization.
-* **Financing Plans & Garage Delivery**: Configure installment/financing options and automatic delivery to player garages upon purchase.
+Config.Locale = "en"
+Config.Debug = false
+Config.CurrencySymbol = "$"
+Config.VehicleKeys = "qbx_vehiclekeys"
+Config.Framework = "auto"
+
+Config.FrameworkMoneyTypeMap = {
+	money = "cash",
+	bank = "bank",
+}
+```

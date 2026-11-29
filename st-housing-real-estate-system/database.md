@@ -1,19 +1,22 @@
 # Database
 
-## 🗄️ Database Setup (SQL)
+```sql
+CREATE TABLE IF NOT EXISTS `ST_housing` (
+  `id` int(11) NOT NULL AUTO_INCREMENT,
+  `citizenid` varchar(50) DEFAULT NULL,
+  `name` varchar(50) DEFAULT NULL,
+  `data` text DEFAULT '[]',
+  `settings` text DEFAULT '[]',
+  `furniture` longtext DEFAULT '[]',
+  `exterior` longtext DEFAULT '[]',
+  `doors` longtext DEFAULT '[]',
+  `construction` text DEFAULT '[]',
+  `positions` longtext DEFAULT NULL,
+  `holders` longtext DEFAULT '[]',
+  `garage` longtext DEFAULT '[]',
+  PRIMARY KEY (`id`) USING BTREE
+) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_general_ci;
 
-`ST_housing` uses **`oxmysql`** to persistently store all real estate data across restarts, including:
-
-* Owned and listed properties, prices, entrances, and garage coordinates
-* Keyholders, tenants, and door lock states
-* Dynamic placed furniture coordinates and rotations
-* Persistent house stashes and wardrobe storage
-
-***
-
-## 📋 Database Requirements
-
-| Requirement | Details                                                          |
-| ----------- | ---------------------------------------------------------------- |
-| `oxmysql`   | Required and must start **before** `ST_housing` in `server.cfg`. |
-| Engine      | MySQL 8.0+ / MariaDB 10.5+ recommended.                          |
+ALTER TABLE `users`
+  ADD COLUMN IF NOT EXISTS `last_house` VARCHAR(255) NULL;
+```

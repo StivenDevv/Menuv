@@ -1,12 +1,32 @@
 # Config
 
-Configure cafe stations, seating interactions, boba recipes, and POS register billing in `config.lua`.
 
-### Main Configuration Options
 
-| Option               | Description                                                        |
-| -------------------- | ------------------------------------------------------------------ |
-| `Config.JobName`     | Cafe employee job name (e.g. `uwucafe`)                            |
-| `Config.Stations`    | Boba tea machines, espresso/dessert prep, trays, and POS registers |
-| `Config.Seating`     | Interactive customer chairs, plushie/cat animations, and props     |
-| `Config.Consumables` | Stress reduction, hunger, and thirst values for menu items         |
+```lua
+Config = {}
+
+Config.Debug = false
+Config.Framework = "auto" -- qbcore, ESX, auto
+Config.Inventory = "ox"   -- ox, quasar, qb
+Config.Target = "ox_target"
+Config.BossMenu = "auto"
+Config.NotificationType = "ox_lib"
+Config.Progress = "ox_lib_square"
+Config.Clothing = "illenium-appearance"
+
+Config.JobName = "uwu"
+Config.BossGrade = 4
+Config.NeedDuty = true
+Config.NeedCleanHands = true
+
+Config.CatCafe = {
+    PolyZone = {
+        coords = vector3(-584.79, -1062.54, 22.68),
+        size = vec3(47.0, 42.0, 50),
+        rotation = 359,
+        debug = false,
+        RemovePeds = true,
+        radius = 50.0
+    }
+}
+```

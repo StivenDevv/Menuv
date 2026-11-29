@@ -1,12 +1,13 @@
 # Config
 
-Define crafting recipes, craft durations, success rates, and workbench coordinates in `config.lua`.
+```lua
+Config = {}
 
-### Main Configuration Options
-
-| Option               | Description                                                       |
-| -------------------- | ----------------------------------------------------------------- |
-| `Config.Workbenches` | Coordinates, prop models, and job/gang restrictions per workbench |
-| `Config.Recipes`     | Required ingredients, output items, craft time, and success rate  |
-| `Config.Blueprints`  | Enable blueprint item requirements for restricted/weapon recipes  |
-| `Config.Levels`      | XP thresholds and level unlock requirements                       |
+Config.Locale = 'en'
+Config.Framework = 'auto' -- auto, esx, qbcore, qbox
+Config.CraftingProp = `gr_prop_gr_bench_02b`
+Config.UseSkills = false
+Config.UseProgressBar = 'ox_lib'
+Config.CreatorPermission = 'admin'
+Config.CreatorCommand = 'craftcreator'
+```

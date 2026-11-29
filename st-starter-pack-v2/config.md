@@ -1,12 +1,42 @@
 # Config
 
-Configure starter pack rewards, NPC location, claim command, and kit items in `config.lua`.
+```lua
+Config = {}
 
-### Main Configuration Options
+Config.Debug = false
+Config.Framework = "auto"
+Config.Locales = "en"
+Config.SpawnGarage = "pillboxgarage"
+Config.DiscordWebhook = ""
 
-| Option           | Description                                            |
-| ---------------- | ------------------------------------------------------ |
-| `Config.Items`   | List of starter items and quantities granted on claim  |
-| `Config.Money`   | Starting cash or bank bonus amount                     |
-| `Config.Vehicle` | Optional starter vehicle model & garage delivery       |
-| `Config.NPC`     | Claim ped model, coordinates, and target/textui prompt |
+Config.UseTarget = false
+Config.TargetSystem = "auto"
+Config.TargetDistance = 2.5
+Config.TextUIDistance = 2.5
+Config.DrawText = "ST-textui"
+Config.VehicleKeys = "auto"
+Config.FuelSystem = "auto"
+Config.SpawnFuel = 100.0
+
+Config.Packs = {
+    male = {
+        label = "Male",
+        charImage = "img/perso.png",
+        cash = 20000,
+        items = {
+            { name = "pear18_black", count = 1 },
+            { name = "water", count = 5 },
+            { name = "lockpick", count = 5 },
+            { name = "burger", count = 5 },
+        },
+        vehicles = {
+            {
+                id = 1,
+                model = "comet6",
+                label = "Comet 6",
+                description = "High-performance sports vehicle"
+            }
+        }
+    }
+}
+```

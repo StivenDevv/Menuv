@@ -1,13 +1,26 @@
 # Config
 
-Configure club admission fees, VIP private booths, DJ audio zones, and bar recipes in `config.lua`.
 
-### Main Configuration Options
 
-| Option              | Description                                            |
-| ------------------- | ------------------------------------------------------ |
-| `Config.JobName`    | Club employee job identifier (e.g. `unicorn`)          |
-| `Config.Admission`  | Entrance fee pricing and society revenue routing       |
-| `Config.VIPBooths`  | Private booth locations, privacy curtains, and pricing |
-| `Config.DJBooth`    | Music URL / spatial audio settings and permissions     |
-| `Config.BarRecipes` | Drink ingredients and crafting timers                  |
+```lua
+Config = {}
+
+Config.Debug = false
+Config.Framework = "auto-detect" -- auto-detect, qbcore, ESX, standalone
+Config.Target = "auto-detect"    -- auto-detect, ox_target, qb-target
+Config.BossMenu = "auto-detect"
+Config.NotificationType = "ox_lib"
+Config.Progress = "ox_lib"
+Config.Clothing = "auto-detect"
+Config.Context = "ox_lib"
+Config.Input = "ox_lib"
+Config.TextUI = "ox_lib"
+
+Config.JobName = "unicorn"
+Config.BossGrade = 4
+Config.NeedDuty = true
+Config.NeedCleanHands = true
+
+Config.Inventory = "ox"
+Config.NudityStrippers = false
+```
