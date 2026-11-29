@@ -1,6 +1,6 @@
 # Config
 
-Configure restaurant locations, job restrictions, cooking stations, consumable effects, and custom recipes in `config.lua`.
+Configure restaurant locations, job restrictions, cooking stations, consumable effects, and custom recipes in `config.lua`
 
 ### Main Configuration Options
 
