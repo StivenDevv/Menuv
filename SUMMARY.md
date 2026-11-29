@@ -55,3 +55,6 @@
   * [Database](readme-13/database.md)
   * [cfg](readme-13/cfg.md)
   * [Install](readme-13/install.md)
+* [ST\_phone (Smartphone)](st_phone-smartphone.md)
+* [ST\_admin (Admin Panel)](st_admin-admin-panel.md)
+* [ST\_Propplacer (Prop Creator)](st_propplacer-prop-creator.md)
