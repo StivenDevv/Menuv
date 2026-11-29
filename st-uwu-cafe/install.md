@@ -1,6 +1,6 @@
 # Install
 
-### Requirements & Dependencies
+Requirements & Dependencies
 
 | Dependency                | Type        | Description                                                   |
 | ------------------------- | ----------- | ------------------------------------------------------------- |
@@ -22,3 +22,26 @@ ensure ST_uwucafe
 
 3. Add the cafe menu items and ingredients to `ox_inventory/data/items.lua`.
 4. Restart your server and verify the UwU Cafe stations in-game.
+
+
+
+
+
+#### 💼 QBCore / Qbox Job Configuration (qb-core/shared/jobs.lua or qbx\_core/shared/jobs.lua)
+
+```lua
+['uwu'] = {
+    label = 'Uwu Cafe',
+    defaultDuty = true,
+    offDutyPay = false,
+    grades = {
+        ['0'] = { name = 'Recruit', payment = 50 },
+        ['1'] = { name = 'Novice', payment = 75 },
+        ['2'] = { name = 'Experienced', payment = 100 },
+        ['3'] = { name = 'Advanced', payment = 125 },
+        ['4'] = { name = 'Manager', payment = 150 },
+        ['5'] = { name = 'Boss', isboss = true, payment = 200 },
+    },
+},
+
+```

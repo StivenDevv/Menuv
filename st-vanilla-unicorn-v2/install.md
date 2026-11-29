@@ -22,3 +22,30 @@ ensure ST_unicornV2
 
 3. Add all bar drinks and alcohol items into `ox_inventory/data/items.lua`.
 4. Restart your server and verify the club stations in-game.
+
+
+
+
+
+
+
+
+
+#### 💼 QBCore / Qbox Job Configuration (qb-core/shared/jobs.lua or qbx\_core/shared/jobs.lua)
+
+
+
+```lua
+['unicorn'] = {
+    label = 'Vanilla Unicorn',
+    defaultDuty = true,
+    offDutyPay = false,
+    grades = {
+        ['0'] = { name = 'Recruit', payment = 50 },
+        ['1'] = { name = 'Novice', payment = 75 },
+        ['2'] = { name = 'Experienced', payment = 100 },
+        ['3'] = { name = 'Advanced', payment = 125 },
+        ['4'] = { name = 'Boss', isboss = true, payment = 200 },
+    },
+},
+```

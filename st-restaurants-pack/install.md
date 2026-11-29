@@ -22,3 +22,15 @@ ensure ST_restaurantes
 
 3. Add all restaurant food and ingredient items into `ox_inventory/data/items.lua`.
 4. Restart your server and verify restaurant stations and registers in-game.
+
+
+
+
+
+#### 💼 QBCore / Qbox Job Configuration (qb-core/shared/jobs.lua or qbx\_core/shared/jobs.lua)
+
+
+
+```lua
+// Some code
+```
