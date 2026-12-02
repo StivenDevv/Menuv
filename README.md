@@ -1,8 +1,33 @@
 ---
 icon: code
+coverY: 0
+layout:
+  width: default
+  cover:
+    visible: true
+    size: background
+    mask: radial
+  title:
+    visible: true
+  description:
+    visible: true
+  tableOfContents:
+    visible: true
+  outline:
+    visible: true
+  pagination:
+    visible: true
+  metadata:
+    visible: true
+  tags:
+    visible: true
+  actions:
+    visible: true
+  anchors:
+    visible: true
 ---
 
-# Stiven Scripts Docs
+# Welcome to Stiven Scripts
 
 Welcome to the official **Stiven Scripts** documentation! 🚀\
 Here you'll find everything you need to install, configure, and get the most out of our scripts for your server.
