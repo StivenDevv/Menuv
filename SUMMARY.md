@@ -1,6 +1,7 @@
 # Table of contents
 
-* [ST Drugs Creator](README.md)
+* [Stiven Scripts Docs](README.md)
+* [ST Drugs Creator](<README (1).md>)
   * [Config](readme/config.md)
   * [Batabase](readme/batabase.md)
   * [Install](readme/install.md)
